@@ -1,0 +1,292 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: #f9f9f9;
+    color: #333;
+
+    min-height: 100vh;       /* يجعل الصفحة بارتفاع شاشة كاملة */
+    display: flex;           /* ترتيب عمودي */
+    flex-direction: column;  /* العناصر أسفل بعض */
+}
+
+
+header h1 {
+    text-align: center;               /* محاذاة العنوان في الوسط */
+    color: #041c22;                   /* لون النص */
+    transform: translate(30px);       /* تحريك العنوان 30 بكسل إلى اليمين */
+}
+
+header {
+    display: flex;                    /* استخدام flexbox لتوزيع المحتوى */
+    background-color: #24887b;        /* لون خلفية الهيدر */
+    color: white;                     /* لون النص داخل الهيدر */
+    text-align: center;               /* محاذاة النص داخل الهيدر */
+    padding: 20px;                    /* تباعد داخلي داخل الهيدر */
+    justify-content: space-between;  /* توزيع العناصر بين الطرفين */
+    width: 100%;                      /* عرض كامل الصفحة */
+    height: 100px;      
+    font-size: 1.1em;              /* ارتفاع الهيدر */
+}
+
+.banner {
+   width: 150px;                     /* عرض الصورة */
+   height: 150px;                    /* ارتفاع الصورة */
+   border-radius: 75%;               /* جعل الصورة دائرية */
+   object-fit: cover;                /* ملء الصورة للمساحة المحددة بدون تشويه */
+}
+
+nav {
+    margin-top: 10px;                /* هامش علوي لنافذة التنقل */
+}
+
+nav a {
+    color: #f3de43;                  /* لون الروابط داخل التنقل */
+    font-weight: bold;               /* جعل النص عريض */
+    text-decoration: none;           /* إزالة خط تحت الرابط */
+    display: inline-block;           /* عرض الرابط كعنصر كتلي مدمج */
+    transform: translate(-590px,50px); /* تحريك الرابط إلى اليسار والأسفل */
+    letter-spacing: normal;          /* تباعد الحروف عادي */
+    word-spacing: 5%;                /* تباعد الكلمات بنسبة 5% */
+}
+
+nav span {
+    margin-left: 9px;                /* هامش يساري */
+    transform: translate(-200px,40px); /* تحريك العنصر */
+}
+
+.hero {
+    text-align: center;              /* محاذاة النص في المنتصف */
+    background: #46b5bd;             /* لون الخلفية */
+    padding: 35px;               /* تباعد داخلي من الأعلى والأسفل والجانبين */
+    width: 100%;     
+    font-size: 1.1em;                /* عرض كامل */
+}
+
+.hero h2 {
+    font-size: 2em;                  /* حجم الخط مضاعف */
+    margin-bottom: 10px;             /* هامش سفلي */
+}
+
+.btn {
+    padding: 12px 25px;              /* التباعد الداخلي للزر */
+    background: #f3de43;             /* لون خلفية الزر */
+    color: white;                    /* لون النص */
+    text-decoration: none;           /* إزالة خط الرابط */
+    border-radius: 8px;              /* جعل الزوايا مدورة */
+    font-size: 1.1em;                /* تكبير الخط قليلاً */
+}
+
+.about {
+    padding: 20px 15px;              /* تباعد داخلي */
+    background-color: #fff;          /* خلفية بيضاء */
+    text-align: center;              /* توسيط النص */
+    margin-bottom: 0%;
+    padding: 35px;
+    font-size: 1.1em;
+}
+
+footer {
+    background-color: #24887b;       /* لون خلفية الفوتر */
+    color: white;                    /* لون النص */
+    text-align: center;              /* توسيط المحتوى */
+    padding: 25px;                  /* تباعد داخلي */
+    margin-bottom: 0%;
+   
+
+}
+
+/* === صفحة عرض المنتجات === */
+
+h1 {
+    text-align: center;              /* توسيط العنوان */
+    margin: 30px 0 20px;             /* هامش علوي وسفلي */
+    color: #343a40;                  /* لون النص */
+}
+
+.add-btn {
+    display: inline-block;           /* عرض كعنصر كتلي مدمج */
+    background-color: #29a0a7;       /* لون خلفية الزر */
+    color: white;                    /* لون النص */
+    padding: 12px 18px;              /* التباعد داخل الزر */
+    border-radius: 8px;              /* زوايا مدورة */
+    text-decoration: none;           /* بدون خط أسفل */
+    font-size: 16px;                 /* حجم الخط */
+    margin: 20px;                    /* هوامش خارجية */
+    transition: 0.3s ease;           /* تأثير الانتقال عند التحويم */
+}
+
+.add-btn:hover {
+    background-color: #218838;       /* تغيير اللون عند التحويم */
+}
+
+table {
+    width: 90%;                      /* عرض الجدول 90% من الصفحة */
+    margin: 0 auto 40px auto;        /* توسيط الجدول وهامش سفلي */
+    border-collapse: collapse;       /* إزالة الفراغ بين حدود الخلايا */
+    background-color: white;         /* خلفية الجدول */
+    box-shadow: 0 0 8px rgba(0,0,0,0.1); /* ظل خفيف حول الجدول */
+}
+
+th, td {
+    border: 1px solid #dee2e6;       /* حدود للخلايا */
+    padding: 12px;                   /* تباعد داخلي للخلايا */
+    text-align: center;              /* توسيط النص داخل الخلية */
+}
+
+th {
+    background-color: #343a40;       /* لون خلفية رؤوس الأعمدة */
+    color: white;                    /* لون النص */
+}
+
+img {
+    width: 100px;                    /* عرض الصورة داخل الجدول */
+    height: auto;                    /* الارتفاع تلقائي */
+    border-radius: 4px;              /* زوايا مدورة بسيطة */
+}
+
+.delete-btn {
+    color: red;                      /* لون رابط الحذف */
+    text-decoration: none;           /* إزالة الخط */
+    font-size: 18px;                 /* حجم الخط */
+}
+
+.delete-btn:hover {
+    font-weight: bold;               /* جعل النص عريض عند التحويم */
+}
+
+/* === صفحة إضافة منتج === */
+
+.form-container {
+    width: 400px;                    /* عرض النموذج */
+    margin: 40px auto;               /* توسيطه في الصفحة */
+    background: white;               /* خلفية بيضاء */
+    padding: 30px;                   /* تباعد داخلي */
+    border-radius: 10px;             /* زوايا مدورة */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* ظل خفيف */
+    direction: rtl;                  /* اتجاه النص من اليمين لليسار */
+}
+
+.form-container h2 {
+    text-align: center;              /* توسيط العنوان */
+    color: #343a40;                  /* لون النص */
+}
+
+label {
+    display: block;                  /* جعل التسمية تأخذ سطرًا كاملاً */
+    margin-top: 10px;                /* هامش علوي */
+    font-weight: bold;               /* جعل النص عريض */
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;                     /* عرض كامل للحقل */
+    padding: 10px;                   /* تباعد داخلي */
+    margin-top: 6px;                 /* هامش علوي بسيط */
+    border-radius: 6px;              /* زوايا مدورة */
+    border: 1px solid #ccc;          /* حدود رمادية فاتحة */
+}
+
+input[type="submit"] {
+    background-color: #28a745;       /* خلفية خضراء */
+    color: white;                    /* لون الخط */
+    border: none;                    /* بدون حدود */
+    padding: 12px;                   /* تباعد داخلي */
+    margin-top: 15px;                /* هامش علوي */
+    border-radius: 8px;              /* زوايا مدورة */
+    width: 100%;                     /* عرض كامل */
+    font-size: 16px;                 /* حجم الخط */
+    cursor: pointer;                 /* مؤشر الفأرة عند التمرير */
+}
+
+input[type="submit"]:hover {
+    background-color: #24887b;       /* تغيير اللون عند التحويم */
+}
+
+.product-list {
+    padding: 30px;                   /* تباعد داخلي */
+    text-align: center;              /* توسيط المحتوى */
+}
+
+.product-grid {
+    display: grid;                   /* استخدام شبكة CSS */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* تخطيط الأعمدة */
+    gap: 25px;                       /* مسافة بين العناصر */
+    margin-top: 20px;                /* هامش علوي */
+}
+
+.product-card {
+    background: #fff;                /* خلفية بيضاء */
+    border: 2px solid #24887b;       /* حدود ملونة */
+    border-radius: 10px;             /* زوايا مدورة */
+    padding: 15px;                   /* تباعد داخلي */
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1); /* ظل خفيف */
+}
+
+.product-card img {
+    width: 100%;                     /* عرض الصورة كامل */
+    max-height: 180px;               /* أقصى ارتفاع */
+    object-fit: contain;             /* تحجيم بدون قص */
+    border-radius: 8px;              /* زوايا مدورة */
+}
+
+.product-card h3 {
+    margin: 10px 0 5px;              /* هوامش للعناوين */
+    color: #24887b;                  /* لون النص */
+}
+
+.delete-btn {
+    background-color: #e74c3c;       /* خلفية الزر الحذف */
+    color: white;                    /* لون الخط */
+    padding: 7px 12px;               /* تباعد داخلي */
+    text-decoration: none;           /* إزالة الخط */
+    border-radius: 5px;              /* زوايا مدورة */
+    display: inline-block;           /* عرض كتلي مدمج */
+    margin-top: 10px;                /* هامش علوي */
+}
+
+header h1 {
+    font-size: 2em;                  /* تكبير حجم الخط */
+    text-align: center;              /* توسيط النص */
+    margin: 10px auto;               /* هوامش من الأعلى والأسفل وتوسيط أفقي */
+    word-wrap: break-word;           /* لف الكلمات الطويلة تلقائيًا */
+    max-width: 90%;                  /* الحد الأقصى لعرض النص */
+}
+/* === تأثير 3D على الصورة والعنوان === */
+header {
+    perspective: 1000px; /* لإظهار العمق */
+}
+
+.banner {
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.banner:hover {
+    transform: rotateY(25deg) rotateX(10deg) scale(1.05);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* === تأثير 3D على أزرار الروابط === */
+.btn {
+    box-shadow: 0 5px #c5b534;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* === تأثير 3D على بطاقات المنتجات === */
+.product-card {
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    transform-style: preserve-3d;
+}
+
+.product-card:hover {
+    transform: rotateY(8deg) rotateX(5deg) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+
+
+
